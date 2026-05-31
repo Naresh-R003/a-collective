@@ -430,22 +430,22 @@
             </div>
 
             <div class="contact-right pt-[4.5rem] pr-[2rem] md:pr-[2rem] xl:pr-[8.5rem] pb-[4rem] pl-[4rem]">
-              <form class="contact-form">
+              <form class="contact-form" action="./send.php" method="POST">
                 <div class="contact-form__row">
                   <label>
                     <span>Name</span>
-                    <input type="text" placeholder="Your name" />
+                    <input type="text" name="name" placeholder="Your name" required />
                   </label>
                   <label>
                     <span>E-mail</span>
-                    <input type="email" placeholder="you@example.com" />
+                    <input type="email" name="email" placeholder="you@example.com" required />
                   </label>
                 </div>
 
                 <label>
                   <span>I Am a...</span>
                   <div class="select-wrap">
-                    <select>
+                    <select name="role" required>
                       <option>University</option>
                       <option>Startup</option>
                       <option>Investor</option>
@@ -456,7 +456,7 @@
 
                 <label class="contact-form__message">
                   <span>A short message</span>
-                  <textarea placeholder="Tell us what you're hoping for from the collective."></textarea>
+                  <textarea name="message" placeholder="Tell us what you're hoping for from the collective." required></textarea>
                 </label>
 
                 <div class="contact-form__footer">
