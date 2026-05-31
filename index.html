@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A-Collective</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="portfolio-shell">
+      <header class="border-b border-white/10 bg-white text-[#111111]">
+        <div class="section-width relative flex items-center justify-between py-4 md:py-7">
+          <a href="#" class="flex items-center gap-3">
+            <div class="leading-none">
+              <img src="./assets/images/layout/logo-blue.png" alt="A-Collective" class="h-12 w-auto" />
+            </div>
+          </a>
+
+          <button
+            class="mobile-nav-toggle lg:hidden"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            data-mobile-nav-toggle
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav id="primary-navigation" class="primary-navigation">
+            <a class="nav-link-dark" href="#">Home</a>
+            <a class="nav-link-dark is-active" href="#">Universities</a>
+            <a class="nav-link-dark" href="#">Startups</a>
+            <a class="nav-link-dark" href="#">Network</a>
+            <a class="nav-link-dark" href="#">Partners</a>
+            <a class="nav-link-dark" href="#">About Us</a>
+            <a href="#" class="btn-cta-dark text-nowrap">Get in Touch</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-section relative overflow-hidden bg-[#fbfaf7] text-[#151515]">
+          <div class="hero-background-grid"></div>
+          <div class="hero-background-dots"></div>
+          <div class="section-width relative z-10 grid min-h-[calc(100svh-88px)] items-center gap-12 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-18">
+            <div class="max-w-xl">
+              <h1 class="text-3xl md:text-3xl lg:text-4xl xl:text-5xl leading-[0.94] font-bold tracking-normal text-[#1f1f23]">
+                A borderless
+                <br />
+                university-led
+                <span class="block text-[#302e80]">startup network.</span>
+              </h1>
+              <p class="mt-7 max-w-lg text-sm leading-[1.5] text-[#4d4d55] xl:text-base">
+                Connecting universities, founders, investors, incubators, and mentors across continents, creating equitable access to global entrepreneurial opportunities.
+              </p>
+              <div class="mt-10">
+                <a href="#" class="btn-primary-dark">Explore the collective</a>
+              </div>
+            </div>
+
+            <div class="relative lg:pt-8">
+              <div class="hero-video-frame">
+                <div class="hero-video-placeholder">
+                  <img src="./assets/images/hero/image.png" alt="Hero video placeholder" class="hero-video-placeholder__image" />
+                  <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.08),transparent_60%)]"></div>
+                  <!-- <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="flex h-20 w-20 items-center justify-center rounded-full border-4 border-white bg-white/10 ">
+                      <div class="ml-1 h-0 w-0 border-y-[16px] border-y-transparent border-l-[26px] border-l-white"></div>
+                    </div>
+                  </div> -->
+                </div>
+              </div>
+              <p class="mt-4 text-right text-xs text-[#666] xl:text-sm">Click here to play the video →</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="sub-hero-section">
+          <div class="section-width padding-top padding-bottom">
+            <div class="sub-hero-band">
+              <div class="grid gap-8 lg:grid-cols-2">
+                <article class="event-card">
+                  <p class="event-kicker">THIS MONTH</p>
+                  <div class="event-card__frame">
+                    <div class="event-card__border">
+                      <div class="event-card__pad">
+                        <div class="event-card__inner">
+                          <div class="event-card__image event-card__image--meeting"></div>
+                          <div class="event-card__body">
+                            <h3 class="event-card__title">QUARTERLY GLOBAL UPDATE - JULY 2026</h3>
+                            <p class="event-card__text">
+                              Online, 2nd Tuesday. Keynote and ecosystem-wide briefing across the seven stakeholder groups.
+                            </p>
+                            <div class="event-card__action">
+                              <a href="#" class="btn-read-more">Read More <span aria-hidden="true">→</span></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="event-card">
+                  <p class="event-kicker">UPCOMING</p>
+                  <div class="event-card__frame">
+                    <div class="event-card__border">
+                      <div class="event-card__pad">
+                        <div class="event-card__inner">
+                          <div class="event-card__image event-card__image--building"></div>
+                          <div class="event-card__body">
+                            <h3 class="event-card__title">Soft Launch at Atria Radisson Blu</h3>
+                            <p class="event-card__text">
+                              An evening with 30-40 ecosystem partners marking the formal arrival of the collective. June 2026, Bengaluru.
+                            </p>
+                            <div class="event-card__action">
+                              <a href="#" class="btn-read-more">Read More <span aria-hidden="true">→</span></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="relative xl:pb-28 overflow-hidden bg-white">
+          <div class="section-width padding-top padding-bottom">
+            <div class="grid items-start gap-8 lg:grid-cols-[1.4fr_0.92fr] lg:gap-4">
+              <div class="relative">
+                <h2 class="relative z-20 text-[clamp(3.25rem,10vw,8.5rem)] leading-[0.88] font-black tracking-normal text-[#1f1f23]">
+                  <span class="block">What</span>
+                  <span class="block text-[#302e80]">We</span>
+                  <span class="block">Do</span>
+                </h2>
+
+                <div class="relative z-30 mx-auto mt-[-0.4rem] w-[min(100%,28rem)] sm:w-[min(100%,32rem)] lg:absolute lg:left-[30%] lg:top-[2%] lg:mt-0 lg:w-[min(100%,26rem)]  xl:w-[min(100%,32rem)]">
+                  <img src="./assets/images/what-we-do/image.png" alt="" class="h-auto w-full object-contain" />
+                </div>
+              </div>
+
+              <div class="relative z-30 pt-0 text-sm xl:text-base leading-[1.5] text-[#303038] lg:pt-28">
+                <p>
+                  <strong>A-Collective</strong> is a not-for-profit ecosystem builder with two for-profit subsidiaries. We connect universities, incubators, accelerators, founders, investors, and mentors so ventures born inside academic institutions can find the capital, expertise, and partners they need to grow.
+                </p>
+
+                <p class="mt-5">
+                  Our work spans the world's most mature university foundations and the emerging business-school programs reshaping entrepreneurship at scale, creating a curated system built on trust, expertise, and measurable impact.
+                </p>
+
+                <div class="mt-10">
+                  <a href="#" class="btn-cta-dark">Read our value proposition <span aria-hidden="true">?</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+                <section class="collective-section">
+          <div class="section-width padding-top padding-bottom">
+            <div class="collective-header">
+              <p class="collective-kicker">THE COLLECTIVE</p>
+              <h2 class="collective-title">Seven groups. One ecosystem</h2>
+              <p class="collective-subtitle">A seamless global ecosystem of stakeholders, each playing a distinct role.</p>
+            </div>
+
+            <div class="collective-panel">
+              <div class="collective-carousel" data-collective-carousel>
+                <div class="collective-row collective-row--top">
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">1</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Universities</h3>
+                    <p class="text-sm">Leading global universities with startups DNA.</p>
+                  </article>
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">2</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Advisors</h3>
+                    <p class="text-sm">Strategic leaders, network connectors, and policy influencers.</p>
+                  </article>
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">3</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Champions <small>(The Enablers)</small></h3>
+                 <p class="text-sm">Business and ecosystem practitioners driving program execution and mentoring.</p>
+                  </article>
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">4</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Patrons &amp; Well-Wishers</h3>
+                 <p class="text-sm">Supporters providing advocacy, funding, and expertise. Impact funds from philanthropists and corporate CSR.</p>
+                  </article>
+                </div>
+
+                <div class="collective-row collective-row--bottom">
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">5</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Investing Boards</h3>
+             <p class="text-sm">Oversight body of founding partners and senior contributors who steward the collective.</p>
+                  </article>
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">???</div>
+                    <div class="collective-card__index">6</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Secretariat</h3>
+          <p class="text-sm">Hub for operations, programs, and communications.</p>
+                  </article>
+                  <article class="collective-card" data-collective-card>
+                    <div class="collective-card__icon" aria-hidden="true">??</div>
+                    <div class="collective-card__index">7</div>
+                    <div class="collective-card__line"></div>
+                    <h3>Investors &amp; Partners</h3>
+            <p class="text-sm">Accelerators, incubators, investors, corporates, and governmental bodies.</p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="collective-dots" data-collective-dots aria-label="Collective card navigation"></div>
+
+              <div class="collective-footer">
+                <a href="#" class="btn-cta-dark">Read our value proposition <span aria-hidden="true">?</span></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="universities-section">
+          <div class="section-width padding-top padding-bottom">
+            <div class="universities-header">
+              <p class="universities-kicker">UNIVERSITIES</p>
+              <h2 class="universities-title">Two models, One ecosystem</h2>
+              <p class="universities-subtitle">
+                University entrepreneurship in the US splits into two distinct shapes. A-Collective works with both.
+              </p>
+            </div>
+
+            <div class="universities-grid">
+              <article class="university-card">
+                <div class="university-card__head">
+                  <span class="university-card__group">GROUP 1</span>
+                  <span class="university-card__label">Independent foundations</span>
+                </div>
+
+                <div class="university-card__content">
+                  <h3>
+                    <span>Top</span>
+                    <strong>50-100</strong>
+                    <span>Universities</span>
+                  </h3>
+                  <p>
+                    Entrepreneurship and Innovation Hubs sit outside the university hierarchy - typically a foundation reporting to the Board of Governors. IP startups, and incubation live with the foundation. Over 99% of faculty-created IP is owned by the foundation, not the university.
+                  </p>
+
+                  <div class="university-card__examples">
+                    <div class="university-card__examples-copy">
+                      <p class="university-card__examples-title">EXAMPLES:</p>
+                      <ul>
+                        <li><strong>University of California</strong> (qb3)</li>
+                        <li><strong>Purdue Research Foundation</strong></li>
+                        <li><strong>Carnegie Mellon</strong></li>
+                      </ul>
+                    </div>
+                    <div class="university-card__examples-image university-card__examples-image--left" aria-hidden="true"></div>
+                  </div>
+
+                  <div class="university-card__footer">
+                    <a href="#">See Group 1 universities <span aria-hidden="true">→</span></a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="university-card">
+                <div class="university-card__head">
+                  <span class="university-card__group">GROUP 2</span>
+                  <span class="university-card__label">Inside the university</span>
+                </div>
+
+                <div class="university-card__content">
+                  <h3>
+                    <span class="is-muted">State and</span>
+                    <strong>Emerging</strong>
+                    <span>Universities</span>
+                  </h3>
+                  <p>
+                    Entrepreneurship and Innovation Hubs sit inside the Business School or a designated centre. No separate foundation. A-Collective engages directly with the centre directors and deans driving the program.
+                  </p>
+
+                  <div class="university-card__examples">
+                    <div class="university-card__examples-copy">
+                      <p class="university-card__examples-title">EXAMPLES:</p>
+                      <ul>
+                        <li><strong>University of Illinois Chicago</strong></li>
+                        <li><strong>Santa Clara</strong> <span>(Ciocca Centre)</span></li>
+                        <li><strong>CSU Fresno</strong> <span>(WET Centre, Lyles Centre)</span></li>
+                      </ul>
+                    </div>
+                    <div class="university-card__examples-image university-card__examples-image--right" aria-hidden="true"></div>
+                  </div>
+
+                  <div class="university-card__footer">
+                    <a href="#">See Group 2 universities <span aria-hidden="true">→</span></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="events-section">
+          <div class="section-width padding-top padding-bottom">
+            <div class="events-header">
+              <p class="events-kicker">EVENTS</p>
+              <h2 class="events-title">Where the collective gathers.</h2>
+            </div>
+
+            <div class="events-grid">
+              <article class="event-list-card event-list-card--large">
+                <div class="event-list-card__top">
+                  <div class="event-list-card__icon" aria-hidden="true">📅</div>
+                  <div class="event-list-card__date">
+                    <span>July 4<sup>th</sup></span>
+                    <strong>2026</strong>
+                  </div>
+                </div>
+
+                <div class="event-list-card__body">
+                  <h3>Where the collective gathers</h3>
+                  <p class="event-list-card__meta">ONLINE • 60 MINS</p>
+                  <p class="event-list-card__text">
+                    Recurring on the 2nd Tuesday of July, October, February, and April. Open to all stakeholders in the seven groups. Agenda, registration, and a distinguished global keynote - livestreamed on YouTube and LinkedIn.
+                  </p>
+                  <div class="event-list-card__action">
+                    <a href="#" class="btn-register">Register <span aria-hidden="true">→</span></a>
+                  </div>
+                </div>
+              </article>
+
+              <div class="events-stack">
+                <article class="event-list-card event-list-card--small">
+                  <div class="event-list-card__top">
+                    <div class="event-list-card__icon" aria-hidden="true">📅</div>
+                    <div class="event-list-card__date">
+                      <span>July</span>
+                      <strong>2026</strong>
+                    </div>
+                  </div>
+
+                  <div class="event-list-card__body">
+                    <h3>Soft Launch - High Tea / Dinner</h3>
+                    <p class="event-list-card__meta">PHYSICAL • ATRIA RADISSON BLU, BENGALURU</p>
+                    <p class="event-list-card__text">
+                      An evening with 30-40 ecosystem partners marking the formal arrival of the collective. By invitation.
+                    </p>
+                  </div>
+                </article>
+
+                <div class="events-invite">
+                  <a href="#" class="btn-invite">REQUEST INVITATION</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="playbooks-section">
+          <div class="section-width padding-top padding-bottom">
+            <div class="playbooks-header">
+              <p class="playbooks-kicker">EVENTS</p>
+              <h2 class="playbooks-title">Playbooks for the people who build the ecosystem.</h2>
+            </div>
+
+            <div class="playbooks-panel">
+              <div class="playbooks-grid">
+                <article class="playbook-card">
+                  <h3>Investors Playbook</h3>
+                  <p>From angels and syndicates to family offices and VCs - how the collective works with capital, micro to large.</p>
+                  <div class="playbook-card__action">
+                    <a href="#" class="btn-open">Open <span aria-hidden="true">→</span></a>
+                  </div>
+                </article>
+
+                <article class="playbook-card">
+                  <h3>Incubators Playbook</h3>
+                  <p>How accelerators, university incubators, and independent programs plug into the collective - and what they gain.</p>
+                  <div class="playbook-card__action">
+                    <a href="#" class="btn-open">Open <span aria-hidden="true">→</span></a>
+                  </div>
+                </article>
+
+                <article class="playbook-card">
+                  <h3>Mentors Playbook</h3>
+                  <p>High-quality, actionable, founder-first mentorship. What we ask of mentors, what we offer, and how the matching works.</p>
+                  <div class="playbook-card__action">
+                    <a href="#" class="btn-open">Open <span aria-hidden="true">→</span></a>
+                  </div>
+                </article>
+              </div>
+
+              <div class="playbooks-tags" aria-hidden="true">
+                <span>White Papers</span>
+                <span>Processes</span>
+                <span>Global Eco-System</span>
+                <span>Downloads</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact-section">
+          <div class="contact-shell">
+            <div class="contact-left pt-[4.5rem] pl-[2rem] md:pl-[2rem] xl:pl-[8.5rem] pb-[4rem] pr-[4rem]">
+              <p class="contact-kicker">RESOURCES</p>
+              <h2 class="contact-title">Want to be part of the collective?</h2>
+              <p class="contact-copy">Tell us who you are. We'll be in touch within a week.</p>
+            </div>
+
+            <div class="contact-right pt-[4.5rem] pr-[2rem] md:pr-[2rem] xl:pr-[8.5rem] pb-[4rem] pl-[4rem]">
+              <form class="contact-form">
+                <div class="contact-form__row">
+                  <label>
+                    <span>Name</span>
+                    <input type="text" placeholder="Your name" />
+                  </label>
+                  <label>
+                    <span>E-mail</span>
+                    <input type="email" placeholder="you@example.com" />
+                  </label>
+                </div>
+
+                <label>
+                  <span>I Am a...</span>
+                  <div class="select-wrap">
+                    <select>
+                      <option>University</option>
+                      <option>Startup</option>
+                      <option>Investor</option>
+                      <option>Mentor</option>
+                    </select>
+                  </div>
+                </label>
+
+                <label class="contact-form__message">
+                  <span>A short message</span>
+                  <textarea placeholder="Tell us what you're hoping for from the collective."></textarea>
+                </label>
+
+                <div class="contact-form__footer">
+                  <button type="submit" class="btn-send">Send</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="bg-[#171717] text-white">
+        <div class="section-width section-padding">
+          <div class="grid gap-12 lg:grid-cols-[1.1fr_1.2fr]">
+            <div>
+              <a href="#" class="flex items-center gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-white text-[#171717]">
+                  <span class="text-xl font-black">A</span>
+                </div>
+                <div class="leading-none">
+                  <img src="./assets/images/layout/logo-white.png" alt="A-Collective" class="h-10 w-auto" />
+                </div>
+              </a>
+
+              <div class="mt-8 h-px w-full bg-white/20"></div>
+
+              <p class="mt-10 max-w-md text-sm leading-[1.5] text-white/90 xl:text-base">
+                A global not-for-profit connecting university entrepreneurship to the people, capital, and ideas that move it forward.
+              </p>
+
+              <div class="mt-10 flex items-center gap-6 text-white">
+                <a href="#" class="text-2xl font-bold">in</a>
+                <a href="#" class="text-2xl font-bold">◻</a>
+                <a href="#" class="text-2xl font-bold">X</a>
+              </div>
+            </div>
+
+            <div class="grid gap-10 sm:grid-cols-3">
+              <div>
+                <h3 class="footer-title">SITEMAP</h3>
+                <ul class="footer-list mt-4">
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Universities</a></li>
+                  <li><a href="#">Startups</a></li>
+                  <li><a href="#">Network</a></li>
+                  <li><a href="#">Partners</a></li>
+                  <li><a href="#">About Us</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="footer-title">SITEMAP</h3>
+                <ul class="footer-list mt-4">
+                  <li><a href="#">Investors Playbook</a></li>
+                  <li><a href="#">Incubators Playbook</a></li>
+                  <li><a href="#">Mentors Playbook</a></li>
+                  <li><a href="#">White Papers</a></li>
+                  <li><a href="#">Processes</a></li>
+                  <li><a href="#">Downloads</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="footer-title">SITEMAP</h3>
+                <ul class="footer-list mt-4">
+                  <li><a href="#">News</a></li>
+                  <li><a href="#">Events</a></li>
+                  <li><a href="#">Experts Speak</a></li>
+                  <li><a href="#">hello@a-collective.org</a></li>
+                  <li><a href="#">Bengaluru, India</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-white/10 bg-white/5">
+          <div class="section-width flex flex-col gap-4 py-5 text-sm text-white/75 md:flex-row md:items-center md:justify-between">
+            <p>© 2026 A-Collective. All rights reserved.</p>
+            <div class="flex items-center gap-8">
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
